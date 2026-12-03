@@ -6,7 +6,7 @@ You do **not** need to be an Android daily-driver; everything is laptop + browse
 ## What you ship
 
 - **App id:** `org.skyphusion.prism`
-- **Version:** 1.0.0 (`versionCode` 19)
+- **Version:** 1.0.1 (`versionCode` 20)
 - **Product packs** (same ids as iOS / plane): see `StoreProducts` in prism-kit
 - **Plane redeem:** Worker secret `GOOGLE_PLAY_SERVICE_ACCOUNT_JSON` (Play Console service account)
 

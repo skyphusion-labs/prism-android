@@ -2,7 +2,7 @@
 
 **License:** AGPL-3.0-only  
 **App name:** Prism for Android  
-**Version:** 1.0.0  
+**Version:** 1.0.1  
 **API (playground):** [prism](https://github.com/skyphusion-labs/prism)  
 **Control plane:** [prism-control-plane](https://github.com/skyphusion-labs/prism-control-plane)  
 **Sibling:** [prism-ios](https://github.com/skyphusion-labs/prism-ios)
