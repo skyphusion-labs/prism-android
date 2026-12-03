@@ -44,6 +44,7 @@ buildscript {
         "com.google.protobuf:protobuf-java-util:4.36.2",
         "org.apache.commons:commons-compress:1.28.0",
         "org.apache.commons:commons-lang3:3.22.0",
+        "org.apache.httpcomponents:httpclient:4.5.14",
 
       )
     }
@@ -80,6 +81,7 @@ allprojects {
         "com.google.protobuf:protobuf-java-util:4.36.2",
         "org.apache.commons:commons-compress:1.28.0",
         "org.apache.commons:commons-lang3:3.22.0",
+        "org.apache.httpcomponents:httpclient:4.5.14",
 
         )
       }
@@ -109,6 +111,7 @@ allprojects {
         "com.google.protobuf:protobuf-java-util:4.36.2",
         "org.apache.commons:commons-compress:1.28.0",
         "org.apache.commons:commons-lang3:3.22.0",
+        "org.apache.httpcomponents:httpclient:4.5.14",
 
       )
     }
