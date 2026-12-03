@@ -27,6 +27,9 @@ updates:
     # - billing-ktx 9 changes queryProductDetailsAsync to QueryProductDetailsResult
     # - AGP 10. 9.4.1 is the compileSdk 37 line (API 37 needs AGP >= 9.1.1, and
     #   9.4.1 is the current stable whose minimum Gradle is 9.6).
+    # - compose-bom 2026.11.01 and later (androidx.compose 1.13): its AARs need compileSdk 37.1
+    #   or later and :app:checkDebugAarMetadata fails on compileSdk 37 (#90, blocked #89).
+    #   Remove this ignore in the change that raises compileSdk.
     # - bouncycastle 1.85.2 is not published (latest jdk18on is 1.85); #50 then #52
     ignore:
       - dependency-name: "gradle"
@@ -35,6 +38,8 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "com.android.application"
         update-types: ["version-update:semver-major"]
+      - dependency-name: "androidx.compose:compose-bom"
+        versions: [">= 2026.11.00"]
       - dependency-name: "org.bouncycastle:bcprov-jdk18on"
         versions: ["1.85.2"]
       - dependency-name: "org.bouncycastle:bcpkix-jdk18on"
