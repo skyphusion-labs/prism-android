@@ -61,3 +61,4 @@ Also forced on the AGP build classpath (tooling only, not app runtime):
 | `com.google.protobuf:protobuf-java` (+ kotlin/util) | `4.35.1` |
 | `org.apache.commons:commons-compress` | `1.28.0` |
 | `org.apache.commons:commons-lang3` | `3.20.0` |
+| `org.apache.httpcomponents:httpclient` | `4.5.14` | GHSA-7r82-7xv7-xcpj (fixed in 4.5.13); `httpmime` 4.5.6 declares 4.5.6 and AGP resolves it up to 4.5.14 |
