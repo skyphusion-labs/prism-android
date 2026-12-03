@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "org.skyphusion.prism"
-version = "1.0.0"
+version = "1.0.1"
 
 dependencies {
   implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
