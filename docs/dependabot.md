@@ -62,3 +62,4 @@ Also forced on the AGP build classpath (tooling only, not app runtime):
 | `org.apache.commons:commons-compress` | `1.28.0` |
 | `org.apache.commons:commons-lang3` | `3.20.0` |
 | `org.apache.httpcomponents:httpclient` | `4.5.14` | GHSA-7r82-7xv7-xcpj (fixed in 4.5.13); `httpmime` 4.5.6 declares 4.5.6 and AGP resolves it up to 4.5.14 |
+| `com.google.guava:guava` | `33.7.2-jre` | GHSA-xxph-c9ww-hj94 (deserialization of CompactHashMap/CompactHashSet/MapMakerInternalMap allocates without bound; fixed in 33.7.2). Build-tooling classpath resolved 33.4.0-jre. |
