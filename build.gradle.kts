@@ -45,6 +45,7 @@ buildscript {
         "org.apache.commons:commons-compress:1.28.0",
         "org.apache.commons:commons-lang3:3.22.0",
         "org.apache.httpcomponents:httpclient:4.5.14",
+        "com.google.guava:guava:33.7.2-jre",
 
       )
     }
@@ -82,6 +83,7 @@ allprojects {
         "org.apache.commons:commons-compress:1.28.0",
         "org.apache.commons:commons-lang3:3.22.0",
         "org.apache.httpcomponents:httpclient:4.5.14",
+        "com.google.guava:guava:33.7.2-jre",
 
         )
       }
@@ -112,6 +114,7 @@ allprojects {
         "org.apache.commons:commons-compress:1.28.0",
         "org.apache.commons:commons-lang3:3.22.0",
         "org.apache.httpcomponents:httpclient:4.5.14",
+        "com.google.guava:guava:33.7.2-jre",
 
       )
     }
