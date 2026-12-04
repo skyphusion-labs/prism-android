@@ -36,6 +36,7 @@ import org.skyphusion.prism.PrismClient
 import org.skyphusion.prism.PrismError
 import org.skyphusion.prism.SecretStore
 import org.skyphusion.prism.SecretStoreKeys
+import org.skyphusion.prism.SpendPreview
 import org.skyphusion.prism.Transcript
 import org.skyphusion.prism.VideoClipDuration
 import org.skyphusion.prism.prismUserFacingError
@@ -468,14 +469,15 @@ class AppViewModel(
   val musicSpendPreview: String? get() = spendPreview(selectedMusicModel)
 
   /** Unit-price preview for image/video (catalog priceSnippet). */
-  fun spendPreview(model: ControlPlaneModel?): String? {
-    val p = model?.priceSnippet() ?: return null
-    if (p == "included") return "Est. cost: included (no unit charge on this plan rate)"
-    return "Est. cost: $p per request (metered after success)"
-  }
+  fun spendPreview(model: ControlPlaneModel?, seconds: Int? = null): String? =
+    SpendPreview.text(model, seconds)
 
   val imageSpendPreview: String? get() = spendPreview(selectedImageModel)
-  val videoSpendPreview: String? get() = spendPreview(selectedVideoModel)
+  val videoSpendPreview: String?
+    get() {
+      val m = selectedVideoModel ?: return null
+      return spendPreview(m, VideoClipDuration.limits(m.id).clamp(videoDurationSeconds))
+    }
 
   /**
    * Chat send cost hint + capability line (token rates are not per-request exact).
