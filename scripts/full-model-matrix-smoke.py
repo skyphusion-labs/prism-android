@@ -582,8 +582,7 @@ def run_matrix(args: argparse.Namespace) -> int:
     for m in by_mod.get("tts", []):
         mid = m["id"]
         t0 = time.monotonic()
-        # MeloTTS has been flaky on CF (AiError 3043); allow one retry.
-        attempts = 2 if "melotts" in mid else 1
+        attempts = 1
         job_id = None
         ok = False
         detail = ""

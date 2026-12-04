@@ -40,7 +40,7 @@ class PrismClientCompactTest {
               "summary": "User asked about cats. Assistant recommended whiskers.",
               "through_turn_index": 2,
               "keep_recent": 2,
-              "model": "@cf/meta/llama-3.2-3b-instruct",
+              "model": "@cf/google/gemma-4-26b-a4b-it",
               "updated_at": "2026-08-05T12:00:00.000Z"
             },
             "turns_summarized": 3,
@@ -54,7 +54,7 @@ class PrismClientCompactTest {
       c.compactConversation(
         id = "conv_1",
         keepRecent = 2,
-        model = "@cf/meta/llama-3.2-3b-instruct",
+        model = "@cf/google/gemma-4-26b-a4b-it",
       )
     assertEquals("conv_1", res.conversationId)
     assertEquals(3, res.turnsSummarized)
@@ -70,7 +70,7 @@ class PrismClientCompactTest {
     assertEquals("/api/conversations/conv_1/compact", req.path)
     val body = req.body.readUtf8()
     assertTrue(body.contains("\"keep_recent\":2"))
-    assertTrue(body.contains("llama-3.2-3b-instruct"))
+    assertTrue(body.contains("gemma-4-26b-a4b-it"))
   }
 
   @Test

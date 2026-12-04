@@ -1114,7 +1114,6 @@ class AppViewModel(
     if (selectedSpeechModelId == null || speech.none { it.id == selectedSpeechModelId }) {
       selectedSpeechModelId =
         speech.firstOrNull { it.id.contains("aura-2-en") }?.id
-          ?: speech.firstOrNull { it.id.contains("melotts") }?.id
           ?: speech.firstOrNull()?.id
     }
     if (selectedSttModelId == null || stt.none { it.id == selectedSttModelId }) {

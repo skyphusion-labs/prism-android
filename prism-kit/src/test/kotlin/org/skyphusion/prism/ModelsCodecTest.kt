@@ -15,7 +15,7 @@ class ModelsCodecTest {
         "object": "list",
         "data": [
           {
-            "id": "@cf/meta/llama-3.2-3b-instruct",
+            "id": "@cf/google/gemma-4-26b-a4b-it",
             "display_name": "Llama 3.2 3B",
             "modality": "chat",
             "billing": "workers-ai",
@@ -37,7 +37,7 @@ class ModelsCodecTest {
       """.trimIndent()
     val list = prismJson.decodeFromString(ControlPlaneModelList.serializer(), json)
     assertEquals(2, list.data.size)
-    assertEquals("@cf/meta/llama-3.2-3b-instruct", list.data[0].id)
+    assertEquals("@cf/google/gemma-4-26b-a4b-it", list.data[0].id)
     assertEquals("Llama 3.2 3B", list.data[0].displayName)
     assertEquals(true, list.data[0].streaming)
     assertEquals(true, list.data[0].spendable)
@@ -181,7 +181,7 @@ class ModelsCodecTest {
         "summary": "Prior context about widgets.",
         "through_turn_index": 4,
         "keep_recent": 2,
-        "model": "@cf/meta/llama-3.2-3b-instruct",
+        "model": "@cf/google/gemma-4-26b-a4b-it",
         "updated_at": "2026-08-05T00:00:00.000Z",
         "future_field": true
       }
