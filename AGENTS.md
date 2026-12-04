@@ -69,7 +69,10 @@ The README shape matches prism-ios.
 ## Release
 
 Merge the feature pull request to `main`.
-An annotated tag `v*` builds the GitHub Release and the signed `.aab`.
+No workflow builds a release. `.github/workflows` has only `ci.yml` and `coverage.yml`.
+The maintainer cuts the GitHub Release by hand from the annotated `v*` tag, with notes only (v1.0.1 has no assets).
+The maintainer builds the signed `.aab` on a local machine with `./gradlew :app:bundleRelease` and `keystore.properties` (gitignored).
+CI never holds the signing key.
 Play Internal upload steps are in [docs/PLAY-INTERNAL.md](docs/PLAY-INTERNAL.md) and [docs/RELEASE-1.0.md](docs/RELEASE-1.0.md).
 
 A version changes only in a release pull request.
