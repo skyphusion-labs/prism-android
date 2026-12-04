@@ -22,10 +22,9 @@ CHAT = ["moonshotai/kimi-k3", "openai/gpt-5.5", "openai/o4-mini"]
 STT = [
     "@cf/openai/whisper-large-v3-turbo",
     "@cf/openai/whisper",
-    "@cf/openai/whisper-tiny-en",
     "@cf/deepgram/nova-3",
 ]
-TTS = ["@cf/myshell-ai/melotts"]
+TTS = ["@cf/deepgram/aura-2-en"]
 
 
 def key() -> str:
@@ -135,7 +134,7 @@ def main() -> int:
         rec("stt", mid, ok, r.status_code, detail, time.monotonic() - t0)
         time.sleep(4)
 
-    # MeloTTS: CF has been flaky (AiError 3043); one retry
+    # TTS (Aura-2 English): one retry
     for mid in TTS:
         t0 = time.monotonic()
         ok = False

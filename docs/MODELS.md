@@ -2,7 +2,7 @@
 
 Snapshot from live `GET https://play-proxy.skyphusion.org/v1/models` (2026-08-07 UTC).
 
-**93 models** across modalities. Prices and availability change;
+**87 models** across modalities. Prices and availability change;
 the app always loads the live catalog after enroll. This page is documentation only.
 
 **Auth:** `Authorization: Bearer pcp_<key_id>_<secret>`.
@@ -12,16 +12,16 @@ With **Hide unspendable** on (default), only `spendable: true` models appear in 
 
 | Modality | Count |
 |----------|------:|
-| chat | 44 |
-| image | 21 |
+| chat | 42 |
+| image | 19 |
 | video | 19 |
-| tts | 3 |
-| stt | 4 |
+| tts | 2 |
+| stt | 3 |
 | music | 1 |
 | voice | 1 |
-| **total** | **93** |
+| **total** | **87** |
 
-## chat (44)
+## chat (42)
 
 | Model id | Display name | Tier | Stream | Capabilities | Price |
 |----------|--------------|------|:------:|--------------|-------|
@@ -30,8 +30,6 @@ With **Hide unspendable** on (default), only `spendable: true` models appear in 
 | `@cf/google/gemma-4-26b-a4b-it` | Gemma 4 26B (vision) | standard | yes | — | $0.10 / $0.30 per MTok in/out |
 | `@cf/ibm-granite/granite-4.0-h-micro` | Granite 4.0 Micro (IBM) | standard | yes | — | $0.02 / $0.11 per MTok in/out |
 | `@cf/meta/llama-3.2-11b-vision-instruct` | Llama 3.2 11B (vision) | standard | yes | — | $0.05 / $0.68 per MTok in/out |
-| `@cf/meta/llama-3.2-1b-instruct` | Llama 3.2 1B (tiny, cheap) | standard | yes | — | $0.03 / $0.20 per MTok in/out |
-| `@cf/meta/llama-3.2-3b-instruct` | Llama 3.2 3B | standard | yes | — | $0.05 / $0.34 per MTok in/out |
 | `@cf/meta/llama-3.3-70b-instruct-fp8-fast` | Llama 3.3 70B (fp8) | standard | yes | — | $0.29 / $2.25 per MTok in/out |
 | `@cf/meta/llama-4-scout-17b-16e-instruct` | Llama 4 Scout (MoE, vision) | standard | yes | — | $0.27 / $0.85 per MTok in/out |
 | `@cf/mistralai/mistral-small-3.1-24b-instruct` | Mistral Small 3.1 (vision) | standard | yes | — | $0.35 / $0.56 per MTok in/out |
@@ -70,7 +68,7 @@ With **Hide unspendable** on (default), only `spendable: true` models appear in 
 | `xai/grok-4.3` | Grok 4.3 (xAI) | premium | yes | — | $1.25 / $2.50 per MTok in/out |
 | `xai/grok-4.5` | Grok 4.5 (xAI) | premium | yes | — | $2.00 / $6.00 per MTok in/out |
 
-## image (21)
+## image (19)
 
 | Model id | Display name | Tier | Stream | Capabilities | Price |
 |----------|--------------|------|:------:|--------------|-------|
@@ -80,8 +78,6 @@ With **Hide unspendable** on (default), only `spendable: true` models appear in 
 | `@cf/black-forest-labs/flux-2-klein-9b` | FLUX 2 Klein 9B (frontier) | standard | — | text-to-image, image-input | $0/request |
 | `@cf/leonardo/lucid-origin` | Lucid Origin (Leonardo) | standard | — | text-to-image | $0.0103/request |
 | `@cf/leonardo/phoenix-1.0` | Phoenix 1.0 (Leonardo) | standard | — | text-to-image | $0.00858/request |
-| `@cf/lykon/dreamshaper-8-lcm` | Dreamshaper 8 LCM (fast SD) | standard | — | text-to-image | $0/request |
-| `@cf/stabilityai/stable-diffusion-xl-base-1.0` | Stable Diffusion XL (SDXL) | standard | — | text-to-image | $1e-06/request |
 | `bytedance/seedream-5-lite` | Seedream 5 Lite (ByteDance) | premium | — | text-to-image | $0.02/request |
 | `bytedance/seedream-5-pro` | Seedream 5 Pro (ByteDance) | premium | — | text-to-image | $0.04/request |
 | `google/imagen-4` | Imagen 4 (Google) | premium | — | text-to-image | $0.04/request |
@@ -120,22 +116,20 @@ With **Hide unspendable** on (default), only `spendable: true` models appear in 
 | `xai/grok-imagine-video` | Grok Imagine Video (xAI) | premium | — | text-to-video, image-input | $0.4/request |
 | `xai/grok-imagine-video-1.5-preview` | Grok Imagine Video 1.5 (xAI, preview) | premium | — | text-to-video, image-input | $0.64/request |
 
-## tts (3)
+## tts (2)
 
 | Model id | Display name | Tier | Stream | Capabilities | Price |
 |----------|--------------|------|:------:|--------------|-------|
 | `@cf/deepgram/aura-2-en` | Aura-2 English (Deepgram) | standard | — | — | $0.03/k_characters |
 | `@cf/deepgram/aura-2-es` | Aura-2 Spanish (Deepgram) | standard | — | — | $0.03/k_characters |
-| `@cf/myshell-ai/melotts` | MeloTTS (multilingual) | standard | — | — | $0.000205/audio_minute |
 
-## stt (4)
+## stt (3)
 
 | Model id | Display name | Tier | Stream | Capabilities | Price |
 |----------|--------------|------|:------:|--------------|-------|
 | `@cf/deepgram/nova-3` | Deepgram Nova-3 (accurate) | standard | — | — | $0.0052/audio_minute |
 | `@cf/openai/whisper` | Whisper (general purpose) | standard | — | — | $0.000453/audio_minute |
 | `@cf/openai/whisper-large-v3-turbo` | Whisper Large v3 Turbo (best) | standard | — | — | $0.000513/audio_minute |
-| `@cf/openai/whisper-tiny-en` | Whisper Tiny EN (fast, beta) | standard | — | — | $0/audio_minute |
 
 ## music (1)
 
@@ -155,7 +149,7 @@ With **Hide unspendable** on (default), only `spendable: true` models appear in 
   Defaults: most models 5s, Hailuo 6, Veo string enum up to `8s`.
 - **Hailuo** requires a first-frame image (`image-input-required`).
 - **Async jobs:** video, music, speech always Prefer-async; gpt-image-2 plane auto-async; poll `GET /v1/jobs/:id`.
-- **MeloTTS** (`@cf/myshell-ai/melotts`): intermittent CF AiError 3043; prefer Deepgram Aura-2.
+- **TTS:** MeloTTS was retired by Cloudflare on 2026-11-20 and is no longer in the catalog. The default speech model is Deepgram Aura-2 English (`@cf/deepgram/aura-2-en`).
 - **Live voice** (`@cf/deepgram/flux`): WebSocket STT (`/v1/stt/stream`), not file STT.
 - **Grok video:** needs plane 0.4.14+ (ZDR upload path); signed media via play-proxy.
 
