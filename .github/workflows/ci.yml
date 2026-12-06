@@ -41,7 +41,7 @@ jobs:
         uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6
       - name: Accept licenses
         run: yes | sdkmanager --licenses >/dev/null || true
-      - run: ./gradlew :app:assembleDebug --no-daemon
+      - run: ./gradlew :app:assembleDebug :app:assembleRelease --no-daemon
 
   # `ci` is a REQUIRED status check in the org `aviation-grade-main-org` ruleset and is
   # matched by STRING against the check-run name, which is this job's `name:`. It is an
