@@ -27,8 +27,21 @@ updates:
     # - billing-ktx 9 changes queryProductDetailsAsync to QueryProductDetailsResult
     # - AGP 10. 9.4.1 is the compileSdk 37 line (API 37 needs AGP >= 9.1.1, and
     #   9.4.1 is the current stable whose minimum Gradle is 9.6).
+    # - Kotlin Gradle plugins >= 2.5.0. CodeQL Analyze (java-kotlin) fails with
+    #   "Kotlin version 2.5.0 is too recent. CodeQL currently supports versions
+    #   below 2.4.30" and the org ruleset requires CodeQL (#113). Dependabot names
+    #   the four plugins jvm, plugin.serialization, android and plugin.compose.
+    #   Drop this once CodeQL supports Kotlin 2.5.
     # - bouncycastle 1.85.2 is not published (latest jdk18on is 1.85); #50 then #52
     ignore:
+      - dependency-name: "jvm"
+        versions: [">= 2.5.0"]
+      - dependency-name: "plugin.serialization"
+        versions: [">= 2.5.0"]
+      - dependency-name: "android"
+        versions: [">= 2.5.0"]
+      - dependency-name: "plugin.compose"
+        versions: [">= 2.5.0"]
       - dependency-name: "gradle"
         update-types: ["version-update:semver-major"]
       - dependency-name: "com.android.billingclient:billing-ktx"
