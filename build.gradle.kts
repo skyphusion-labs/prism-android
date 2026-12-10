@@ -1,8 +1,8 @@
 plugins {
-  kotlin("jvm") version "2.4.21" apply false
-  kotlin("plugin.serialization") version "2.4.21" apply false
-  kotlin("android") version "2.4.21" apply false
-  kotlin("plugin.compose") version "2.4.21" apply false
+  kotlin("jvm") version "2.5.0" apply false
+  kotlin("plugin.serialization") version "2.5.0" apply false
+  kotlin("android") version "2.5.0" apply false
+  kotlin("plugin.compose") version "2.5.0" apply false
   id("com.android.application") version "9.5.3" apply false
 }
 
@@ -45,7 +45,7 @@ buildscript {
         "org.apache.commons:commons-compress:1.28.0",
         "org.apache.commons:commons-lang3:3.22.0",
         "org.apache.httpcomponents:httpclient:4.5.14",
-        "com.google.guava:guava:33.7.2-jre",
+        "com.google.guava:guava:33.8.0-jre",
 
       )
     }
@@ -83,7 +83,7 @@ allprojects {
         "org.apache.commons:commons-compress:1.28.0",
         "org.apache.commons:commons-lang3:3.22.0",
         "org.apache.httpcomponents:httpclient:4.5.14",
-        "com.google.guava:guava:33.7.2-jre",
+        "com.google.guava:guava:33.8.0-jre",
 
         )
       }
@@ -114,7 +114,7 @@ allprojects {
         "org.apache.commons:commons-compress:1.28.0",
         "org.apache.commons:commons-lang3:3.22.0",
         "org.apache.httpcomponents:httpclient:4.5.14",
-        "com.google.guava:guava:33.7.2-jre",
+        "com.google.guava:guava:33.8.0-jre",
 
       )
     }
